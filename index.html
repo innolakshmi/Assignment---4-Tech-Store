@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PatentZ - Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">PatentZ Store</div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#patentz" class="nav-link">Patents</a></li>
+                    <li><a href="#geographies" class="nav-link">Geography</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="search">
+                    <input type="text" class="search-input" placeholder="Search patents" aria-label="Search patents">
+                </div>
+                <button class="btn-icon" aria-label="Search">
+                    <span><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </button>
+                <button class="btn-icon cart-btn" data-cart-count="3" aria-label="Cart">
+                    <span><i class="fa-solid fa-basket-shopping"></i></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to PatentZ Advanced Information Portal</h1>
+            <p class="hero-subtitle">Latest Patent Information Made Easy</p>
+            <button class="btn-primary">Download Now</button>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Select the Technology of your Choice</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="software">
+                    <div class="category-icon"><i class="fa-solid fa-laptop"></i></i></div>
+                    <h3>Software</h3>
+                    <p>15 patents</p>
+                </div>
+                <div class="category-card" data-category="electronics">
+                    <div class="category-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Electronics</h3>
+                    <p>10 patents</p>
+                </div>
+                <div class="category-card" data-category="mechanical" data-featured="true">
+                    <div class="category-icon"><i class="fa-solid fa-car-on"></i></div>
+                    <h3>Mechanical</h3>
+                    <p>12 patents</p>
+                </div>
+                <div class="category-card" data-category="chemical">
+                    <div class="category-icon"><i class="fa-solid fa-flask-vial"></i></div>
+                    <h3>Chemical</h3>
+                    <p>8 patents</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <h2 class="section-title">Featured Geographies</h2>
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">USA</button>
+                <button class="filter-btn" data-filter="new">Europe</button>
+                <button class="filter-btn" data-filter="sale">India</button>
+                <button class="filter-btn" data-filter="popular">Japan</button>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 - New Arrival -->
+                <article class="product-card" data-category="electronics" data-status="new">
+                    <div class="product-badge">Latest</div>
+                    <div class="product-image">
+                        <img src="SaaS.jpeg" alt="SaaS">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Software as a Service</h3>
+                        <div class="product-rating" data-rating="5">
+                            <span>⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="product-description">Latest patent claimimg advanced technology</p>
+                        <div class="product-price">
+                            <span class="price-current">$1.99</span>
+                            <span class="price-original">$5.99</span>
+                        </div>
+                        <button class="btn-add-cart" data-product-id="1">Download</button>
+                    </div>
+                </article>
+
+                <!-- Product 2 - On Sale -->
+                <article class="product-card" data-category="laptops" data-status="electronics">
+                    <div class="product-badge sale-badge">Trending Now</div>
+                    <div class="product-image">
+                        <img src="Flash-memory.png" alt="Semiconductor">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Flash Memory</h3>
+                        <div class="product-rating" data-rating="4">
+                            <span>⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="product-description">High-performance flash memory for advanced data storage</p>
+                        <div class="product-price">
+                            <span class="price-current">$2.99</span>
+                            <span class="price-original">$10.99</span>
+                        </div>
+                        <button class="btn-add-cart" data-product-id="2">Download</button>
+                    </div>
+                </article>
+
+                <!-- Product 3 - Popular -->
+                <article class="product-card" data-category="accessories" data-status="emerging">
+                    <div class="product-badge popular-badge">Emerging Tech</div>
+                    <div class="product-image">
+                        <img src="Emerging Tech.jpeg" alt="Emerging Technologies">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Health-Assist Robots</h3>
+                        <div class="product-rating" data-rating="5">
+                            <span>⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="product-description">Robots that assist physically challenged people</p>
+                        <div class="product-price">
+                            <span class="price-current">$2.99</span>
+                        </div>
+                        <button class="btn-add-cart" data-product-id="3">Download</button>
+                    </div>
+                </article>
+
+                <!-- Product 4 - New Arrival -->
+                <article class="product-card" data-category="phones" data-status="new">
+                    <div class="product-badge">Futuristic</div>
+                    <div class="product-image">
+                        <img src="Nanotechnology.jpeg" alt="Nanotechnology">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Non-stick Nano Coatings</h3>
+                        <div class="product-rating" data-rating="4">
+                            <span>⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="product-description">Paint your house without getting your hands messy</p>
+                        <div class="product-price">
+                            <span class="price-current">$6.99</span>
+                        </div>
+                        <button class="btn-add-cart" data-product-id="4">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 5 - On Sale -->
+                <article class="product-card" data-category="electronics" data-status="sale">
+                    <div class="product-badge sale-badge">Interesting</div>
+                    <div class="product-image">
+                        <img src="Magical Rain.jpeg" alt="Magical Rain">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Magical Rain Creation Technology</h3>
+                        <div class="product-rating" data-rating="5">
+                            <span>⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="product-description">World is not dry any more</p>
+                        <div class="product-price">
+                            <span class="price-current">$3.99</span>
+                            <span class="price-original">$10.99</span>
+                        </div>
+                        <button class="btn-add-cart" data-product-id="5">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 6 - Popular -->
+                <article class="product-card" data-category="laptops" data-status="popular">
+                    <div class="product-badge popular-badge">Highly Advanced</div>
+                    <div class="product-image">
+                        <img src="Quantum Computing.jpeg" alt="Gaming Laptop">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Quantum Computing</h3>
+                        <div class="product-rating" data-rating="4">
+                            <span>⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="product-description">Mobile Phone tech gets inspiration from Quantum Computing</p>
+                        <div class="product-price">
+                            <span class="price-current">$5.99</span>
+                        </div>
+                        <button class="btn-add-cart" data-product-id="6">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers-section">
+        <div class="container">
+            <h2 class="section-title">Special Offers</h2>
+            <div class="offers-grid">
+                <div class="offer-card" data-offer-type="discount">
+                    <h3>Flash Sale</h3>
+                    <p>Up to 50% off on select tech patents</p>
+                    <button class="btn-secondary">Download Now</button>
+                </div>
+                <div class="offer-card" data-offer-type="free-shipping">
+                    <h3>Free Shipping</h3>
+                    <p>On orders over $100</p>
+                    <button class="btn-secondary">Order Now</button>
+                </div>
+                <div class="offer-card" data-offer-type="new-customer">
+                    <h3>New to PatentZ</h3>
+                    <p>Get 10% off your first order</p>
+                    <button class="btn-secondary">Avail Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get the latest deals and updates</p>
+            <form class="newsletter-form">
+                <input 
+                    type="email" 
+                    class="email-input" 
+                    placeholder="Enter your email"
+                    required
+                    aria-label="Email address"
+                >
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>PatentZ</h4>
+                    <p>Your trusted patent information provider</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Patents</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Technologies</h4>
+                    <ul class="footer-links">
+                        <li><a href="#software">Sofware</a></li>
+                        <li><a href="#electronics">Electronics</a></li>
+                        <li><a href="#mechanical">Mechanical</a></li>
+                        <li><a href="#chemical">Chemical</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PatentZ. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
